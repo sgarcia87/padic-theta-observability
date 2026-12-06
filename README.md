@@ -24,6 +24,10 @@ The statements concern this fixed model, ramification and class of coordinates. 
 
 The manuscript supplies all-order working proofs. Independent AI-assisted audits reproduced computations, reconstructed the base defect from the ODE and checked the Artin–Hasse device. Complete independent human/formal review, especially the infinite-tail inequalities and precision lifts, and bibliographic priority remain pending. No general CM normalization, intrinsic curve invariant or RH claim is made. The numerical verifiers are not a formal proof.
 
+### All-order audit follow-up (6 December 2026)
+
+[Analytic follow-up](docs/ALL_ORDER_AUDIT.md) checks the infinite-tail inequalities, exceptional chains, support choices and whole-series precision lifting. An additional independent regression checks 50,977 coefficient valuations across 61 admissible (p,d) pairs; the original coordinate, precision, support and repair verifiers were also rerun. The theorem statements are unchanged. This is AI-assisted review, not independent human/formal certification or a priority claim.
+
 ## Reproduction
 
 Python 3.8+ standard library; assertions enabled.
@@ -36,6 +40,7 @@ Python 3.8+ standard library; assertions enabled.
     python verify_theta_precision.py
     python checks/theta_supports/verify_supports.py
     python checks/theta_supports/verify_repair.py
+    python checks/all_order_audit/verify_bounds.py
 
 The source notes and scripts are retained byte-for-byte from [elliptic-fourier-duality v0.1.6](https://github.com/sgarcia87/elliptic-fourier-duality/tree/95ceffd9d285579391e541f1b4b3bd7989c54477). References to DUALITY.md and PADIC_LIFTS.md in the historical notes refer to those companion notes in the original repository; small link stubs identify their stable location. See [migration provenance](PROVENANCE.md). No new DOI or Zenodo publication is asserted.
 

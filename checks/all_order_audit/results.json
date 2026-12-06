@@ -1,0 +1,5 @@
+{
+  "admissible_pairs": 61,
+  "direct_product_valuation_checks": 50977,
+  "scope": "finite regressions of analytic all-order bounds, not formal verification"
+}
