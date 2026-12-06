@@ -20,6 +20,10 @@ Example: p=23,d=6. The original coordinate needs degree 504 and 51 monomials; th
 
 The statements concern this fixed model, ramification and class of coordinates. Higher d are formal models, not necessarily elliptic curves. The classical time integral belongs to Honda's hypergeometric formal-group theory; this work does not claim discovery of that integral.
 
+## Research extension: additional prime classes (6 December 2026)
+
+[Consolidated working supplement](https://github.com/sgarcia87/padic-theta-observability/blob/d821a731f362ccd3e3262218d974f0508e2a384e/research/prime-classes/CONSOLIDATION.md) in the research branch collects the unscaled integrality dichotomy (integral exactly for p=1 mod d), the one-term optimum in the nonexceptional invisible class, the exceptional minimum degree dp ceil(p/d), and Dot's four-term optimum for d<p<2d. The three-profile criterion gives exact support at fixed coordinates and at minimum degree; the (d,p)=(10,47) example separates the two optimization objectives, with Pareto pairs (2350,10) and (2820,9). A further first-order lemma excludes four terms for p>=2d outside an explicit arithmetic subfamily; that subfamily is not solved. Proofs, selected reproduction code and limitations are in the linked research supplement. The remaining visible classes and general global support problem are open. This is a working extension with external review and bibliographic priority pending; v0.1.6, its proofs and audit ledger are unchanged.
+
 ## Review status
 
 The manuscript supplies all-order working proofs. Independent AI-assisted audits reproduced computations, reconstructed the base defect from the ODE and checked the Artin–Hasse device. Complete independent human/formal review, especially the infinite-tail inequalities and precision lifts, and bibliographic priority remain pending. No general CM normalization, intrinsic curve invariant or RH claim is made. The numerical verifiers are not a formal proof.
