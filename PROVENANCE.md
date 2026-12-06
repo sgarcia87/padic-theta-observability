@@ -1,0 +1,7 @@
+# Provenance and version policy
+
+This repository is the new canonical home of the theta correction research. The initial migration preserves the v0.1.6 source files verbatim from https://github.com/sgarcia87/elliptic-fourier-duality/tree/95ceffd9d285579391e541f1b4b3bd7989c54477. The original commit and earlier citations remain valid. Original Fourier identities and reflection lifts stay at their original repository; the local link stubs are navigation aids, not new mathematical manuscripts.
+
+The supplied Theta_2026-12-06_para_Zenodo.zip contains the complete v0.1.5 snapshot (commit 93bb23bd51472277aeff8467bef604c91bf7116a) plus an addendum on supports and repair. The addendum corresponds to sections 4.4 and 4.5 of the v0.1.6 consolidated manuscript; it is not a new independent result. The supplied deposit package is preserved as a historical snapshot, not silently updated or deposited again. A future deposit should cite this new repository and the exact migration commit, retain the original rights notice, and distinguish working proofs from peer review.
+
+The 14 migrated mathematical notes, source scripts and rights notice were matched by Git blob identifiers against their source commit. The README, CITATION.cff, this record, link stubs and overall manifest are migration metadata. The older source and audit notes intentionally retain their original references and review status. New changes should update the consolidated manuscript and audit ledger, not duplicate it in multiple active repositories.
