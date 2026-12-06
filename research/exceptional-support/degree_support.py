@@ -10,6 +10,7 @@ def strip(a,p):
     v=0
     while a%p==0: a//=p;v+=1
     return v,a%p
+
 def coeffs(d,p,N):
     # B_1=1/(d-1), B_(k+1)/B_k=(dk+d/2-1)/(dk+d-1)
     v,u=strip(d-1,p);v=-v;u=pow(u,-1,p);out={}
