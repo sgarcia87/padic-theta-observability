@@ -1,6 +1,6 @@
 # Second-order obstruction and the case (d,p)=(178,4217)
 
-Working research, 6 December 2026. Research direction: Sergi Garcia Mecinas. General second-order argument supplied by Dot; independent residue checks and the large-case bounds by ChatGPT. Baseline: [three-profile theorem](https://github.com/sgarcia87/padic-theta-observability/blob/d821a731f362ccd3e3262218d974f0508e2a384e/research/exceptional-support/NOTE.md) and [first-order obstruction](https://github.com/sgarcia87/padic-theta-observability/blob/d821a731f362ccd3e3262218d974f0508e2a384e/research/prime-classes/new_bound/NOTE.md). All conclusions about polynomial correction support are conditional on those analytic chain and tail results. This is not human/formal peer review, nor a priority claim.
+Working research, 6 December 2026. Research direction: Sergi Garcia Mecinas. General second-order argument supplied with AI assistance; independent residue checks and the large-case bounds by ChatGPT. Baseline: [three-profile theorem](https://github.com/sgarcia87/padic-theta-observability/blob/d821a731f362ccd3e3262218d974f0508e2a384e/research/exceptional-support/NOTE.md) and [first-order obstruction](https://github.com/sgarcia87/padic-theta-observability/blob/d821a731f362ccd3e3262218d974f0508e2a384e/research/prime-classes/new_bound/NOTE.md). All conclusions about polynomial correction support are conditional on those analytic chain and tail results. This is not human/formal peer review, nor a priority claim.
 
 ## 1. Closing the possible four-term exception
 
@@ -21,7 +21,7 @@ Here a=1 and e=b mod p; the binomial coefficient of the leading term supplies (b
 
     B=d²-4db-3b²+2d+b=0 mod p,
 
-because the difference is (b-1)B/[8(b+d)²(b+2d)(1+2d)]. Subtracting A from B gives (b+1)(d-3b)=0 mod p. Since 3<=b<d/2 and p>2d, this forces d=3b as integers. But A then becomes b(7-6b), nonzero mod p (0<6b-7<2d<p). Contradiction. Consequently the global support is >=5 for the entire later exceptional interval p>=2d, even with no degree cap. In d<p<2d, Dot's previous construction attains the exact minimum 4. No sufficiency of five is established.
+because the difference is (b-1)B/[8(b+d)²(b+2d)(1+2d)]. Subtracting A from B gives (b+1)(d-3b)=0 mod p. Since 3<=b<d/2 and p>2d, this forces d=3b as integers. But A then becomes b(7-6b), nonzero mod p (0<6b-7<2d<p). Contradiction. Consequently the global support is >=5 for the entire later exceptional interval p>=2d, even with no degree cap. In d<p<2d, the previous construction attains the exact minimum 4. No sufficiency of five is established.
 
 `verify.py` recomputes the stripped numerator and denominator products separately and checks both new ratios and their first-order predecessors for all 101 eligible pairs with p<=1000, plus (178,4217). At that case b=55, the first-order cancellation roots (W,U,V) are (3484,1708,3484); with t=3484 the second-order roots are (3054,1877,2556). The finite checks support, but do not replace, the proof.
 

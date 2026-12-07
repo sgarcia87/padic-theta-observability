@@ -2,7 +2,7 @@
 
 **Consolidated working manuscript v0.1.6 — 6 December 2026.**
 
-Research direction: Sergi Garcia Mecinas. Mathematical derivations, computations and review assisted by ChatGPT, Dot and Claude. This manuscript consolidates the correction theory of [v0.1.4](THETA_OPTIMAL.md) and the subsequent coordinate and precision studies. Complete working proofs are supplied. Independent AI-assisted audits reproduced the computations, reconstructed the base defect from the ODE and checked the Artin–Hasse factorization device. The infinite-tail inequalities and complete global minimality argument have **not** received line-by-line independent human or formal verification. Bibliographic priority remains open. See [audit and reproduction status](THETA_AUDIT.md) and [rights notice](../LICENSE.md).
+Research direction: Sergi Garcia Mecinas. Mathematical derivations, computations and review assisted by AI tools, including ChatGPT and Claude. This manuscript consolidates the correction theory of [v0.1.4](THETA_OPTIMAL.md) and the subsequent coordinate and precision studies. Complete working proofs are supplied. Independent AI-assisted audits reproduced the computations, reconstructed the base defect from the ODE and checked the Artin–Hasse factorization device. The infinite-tail inequalities and complete global minimality argument have **not** received line-by-line independent human or formal verification. Bibliographic priority remains open. See [audit and reproduction status](THETA_AUDIT.md) and [rights notice](../LICENSE.md).
 
 ## Abstract
 
@@ -385,7 +385,7 @@ Run the standard-library Python scripts with assertions enabled:
 
 The coordinate and precision scripts are the exact source files of the unrestricted-coordinate and sharp-precision packages, respectively, whose outputs were independently replayed before this version. Their SHA-256 digests and expected summaries are recorded in [THETA_AUDIT.md](THETA_AUDIT.md). The source contains finite exact modular checks, not an automated proof of the universal inequalities. The verifier of the coordinate theorem explicitly records the mutations that were rejected within its finite bounds; ten additional omissions were not detected before its cutoff. They are not reported as successful rejection tests. The mathematical argument supplies the all-order claim.
 
-The additional support and repair verifiers are byte-identical to Dot's two source programs, sharing the same series.py. They reproduce 77 supports in 28 profiles and 14 repair profiles, including the exact rational example with v_pi(w_686)=-34. Their expected output hashes and the distinction between local checks and an all-order proof are in THETA_AUDIT.md.
+The additional support and repair verifiers are byte-identical to the two original source programs, sharing the same series.py. They reproduce 77 supports in 28 profiles and 14 repair profiles, including the exact rational example with v_pi(w_686)=-34. Their expected output hashes and the distinction between local checks and an all-order proof are in THETA_AUDIT.md.
 
 Relevant classical antecedents:
 

@@ -1,6 +1,6 @@
 # Hidden Frobenius blocks and a finite theta normalization
 
-Working supplement v0.1.3, 6 December 2026. Research direction: Sergi Garcia Mecinas. Derived by Dot and checked by ChatGPT, including exact reproduction of both private work packages and a further rational Lagrange-inversion check. Not human peer-reviewed, Lean-formalized or independently audited by Claude. Bibliographic priority remains open. See [LICENSE.md](../LICENSE.md).
+Working supplement v0.1.3, 6 December 2026. Research direction: Sergi Garcia Mecinas. Derived with AI assistance and checked by ChatGPT, including exact reproduction of both private work packages and a further rational Lagrange-inversion check. Not human peer-reviewed, Lean-formalized or independently audited by Claude. Bibliographic priority remains open. See [LICENSE.md](../LICENSE.md).
 
 We continue the fixed lemniscatic model in [PADIC_THETA.md](PADIC_THETA.md), not a general CM theta function. Let p=4m+3>=7 be prime, x=sl, f''=x^2, f(0)=f'(0)=0, theta=exp(f), and J(t,s)=f(t+s)-f(t)-f(s). Write h_j=binom(2j,j)/4^j, L(a)=a H(a^4), H(z)=sum H_j z^j, H_j=h_j/(4j+1). The inverse of L is x. Write f_d=[t^d]f.
 
@@ -78,7 +78,7 @@ By the support in degrees divisible by four there are no intervening coefficient
 
 ## 5. Reproduction, provenance and limits
 
-The private Dot packages were reproduced byte for byte: six manifest entries, the 99-prime first-block test, and the 12-prime finite congruence check (8,052 coefficients), with exact exponential and deletion checks at p=7,11,19. A further exact rational Lagrange-inversion implementation is included here as [verify_theta_dwork.py](../verify_theta_dwork.py); it checks 132 congruences, three exact boundaries and three deletion controls. The original private ZIPs are not redistributed.
+The private original packages were reproduced byte for byte: six manifest entries, the 99-prime first-block test, and the 12-prime finite congruence check (8,052 coefficients), with exact exponential and deletion checks at p=7,11,19. A further exact rational Lagrange-inversion implementation is included here as [verify_theta_dwork.py](../verify_theta_dwork.py); it checks 132 congruences, three exact boundaries and three deletion controls. The original private ZIPs are not redistributed.
 
 Run: python verify_theta_dwork.py (Python 3.8+, standard library; assertions enabled).
 

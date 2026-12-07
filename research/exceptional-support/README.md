@@ -1,6 +1,6 @@
 # Exceptional invisible theta — support and Pareto frontier
 
-Research supplement (2026-12-06), not yet merged into the v0.1.6 manuscript. [Mathematical note](NOTE.md): exact support at a fixed coordinate, exact support under the minimum-degree constraint, and the complete two-point Pareto frontier for d=10, p=47. The antecedents are Dot's three privately supplied notes; the original packages are not redistributed here. Independent external review and bibliographic priority remain open.
+Research supplement (2026-12-06), not yet merged into the v0.1.6 manuscript. [Mathematical note](NOTE.md): exact support at a fixed coordinate, exact support under the minimum-degree constraint, and the complete two-point Pareto frontier for d=10, p=47. The antecedents are the three privately supplied AI-assisted notes; the original packages are not redistributed here. Independent external review and bibliographic priority remain open.
 
 ## Reproduce
 
