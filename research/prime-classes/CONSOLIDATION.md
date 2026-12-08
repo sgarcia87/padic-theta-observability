@@ -29,7 +29,7 @@ Here A=r=p mod d, d/2<r<d−1, p²=−1 mod d. Write e=d ceil(p/d). The first do
 
 [Three-profile theorem and exact support criterion](../exceptional-support/NOTE.md): W,U,V are the finite Frobenius-root/ordinary profiles of the first-layer invisible defect, first-layer p-unit coefficients and second-layer poles, respectively. Their leading degrees are d,p²+1,e. The theorem gives the minimum support for each fixed coordinate as |supp W_phi|+|supp U_phi|+|supp V_phi|, and the exact minimum support among degree-optimal coordinates. No symmetry restriction is imposed in the lower bounds. The finite global searches include arbitrary strict mod-p jets. In particular (d,p)=(10,37),(26,73),(34,89) have global minimum 8,6,6 terms. For (10,47) the complete Pareto frontier is {(2350,10),(2820,9)}, verified by two search implementations and independent rational-convolution witnesses. Four terms cannot suffice throughout p>=2d.
 
-[The four-term theorem](dot_04_four_terms/NOTA.md) proves a global lower bound of four for the whole exceptional class, and simultaneous attainability in d<p<2d. The coordinate phi(x)=x+t x^(d+1), t=−1/(6d) mod p, gives correction support {d,p²+1,p²+1+d,2dp}. For (26,47) the original (3666,5) becomes (2444,4). The supplied checker reproduces 120 residue cases, 19 first-interval cases and two exact rational corrected-exponential expansions.
+[The four-term theorem](four_terms/NOTA.md) proves a global lower bound of four for the whole exceptional class, and simultaneous attainability in d<p<2d. The coordinate phi(x)=x+t x^(d+1), t=−1/(6d) mod p, gives correction support {d,p²+1,p²+1+d,2dp}. For (26,47) the original (3666,5) becomes (2444,4). The supplied checker reproduces 120 residue cases, 19 first-interval cases and two exact rational corrected-exponential expansions.
 
 [New first-order support obstruction](new_bound/NOTE.md): in the later interval p>=2d, compare the three cancellation roots at relative order d. The global support is >=5 unless
 
@@ -39,7 +39,9 @@ The proof is conditional on the three-profile theorem and does not determine the
 
 ## Reproduction and audit status
 
-    python3 dot_04_four_terms/comprobar.py
+The four-term note and checker retain their original file contents. The included `four_terms/resultados.json` is a fresh finite replay of the unchanged checker on 8 December 2026, not a byte-identity claim about an unavailable private archived output. Its local manifest covers the note, checker and replay output.
+
+    (cd four_terms && sha256sum -c SHA256SUMS && python3 comprobar.py | diff -u resultados.json -)
     python3 new_bound/check.py
     cd ../exceptional-support
     python3 degree_support.py
